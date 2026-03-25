@@ -1,0 +1,134 @@
+/* App.css */
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.movie-list {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.movie-card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.movie-card button {
+  margin-top: 10px;
+  padding: 8px 12px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.movie-card button:hover {
+  background: #0056b3;
+}
+
+.seat-grid {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.seat-row {
+  display: flex;
+}
+
+.seat-row button {
+  width: 40px;
+  height: 40px;
+  margin: 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  background: #e0e0e0;
+}
+
+.seat-row button:hover {
+  background: #d6f5d6;
+}
+
+.seat-row button:disabled {
+  background: #ffcccc;
+  cursor: not-allowed;
+}
+
+.book-btn {
+  display: block;
+  margin: 20px auto;
+  padding: 10px 20px;
+  background: #28a745;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.book-btn:hover {
+  background: #218838;
+}
+
+.booking-history {
+  margin-top: 30px;
+}
+
+.booking-card {
+  background: #fff;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+.selected-info {
+  background: #fff;
+  padding: 15px;
+  margin: 20px auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  max-width: 400px;
+}
+
+.selected-info h2 {
+  margin-bottom: 10px;
+  color: #007bff;
+}
+
+.selected-info ul {
+  list-style: none;
+  padding: 0;
+}
+
+.selected-info li {
+  background: #d6f5d6;
+  margin: 5px 0;
+  padding: 6px 10px;
+  border-radius: 5px;
+}
+.seat-row button.selected {
+  background: #28a745;
+  color: white;
+  border: none;
+}
+
+.seat-row button.notSelected {
+  background: #e0e0e0;
+  border: 1px solid #ccc;
+}
